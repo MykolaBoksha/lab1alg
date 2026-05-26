@@ -1,0 +1,14 @@
+C:\Users\kolia\AppData\Roaming\r2modmanPlus-local\REPO\profiles\Default\BepInEx\config\lab1alg\lab1alg\bin\Debug\net8.0\lab1alg.exe
+C:\Users\kolia\AppData\Roaming\r2modmanPlus-local\REPO\profiles\Default\BepInEx\config\lab1alg\lab1alg\bin\Debug\net8.0\lab1alg.deps.json
+C:\Users\kolia\AppData\Roaming\r2modmanPlus-local\REPO\profiles\Default\BepInEx\config\lab1alg\lab1alg\bin\Debug\net8.0\lab1alg.runtimeconfig.json
+C:\Users\kolia\AppData\Roaming\r2modmanPlus-local\REPO\profiles\Default\BepInEx\config\lab1alg\lab1alg\bin\Debug\net8.0\lab1alg.dll
+C:\Users\kolia\AppData\Roaming\r2modmanPlus-local\REPO\profiles\Default\BepInEx\config\lab1alg\lab1alg\bin\Debug\net8.0\lab1alg.pdb
+C:\Users\kolia\AppData\Roaming\r2modmanPlus-local\REPO\profiles\Default\BepInEx\config\lab1alg\lab1alg\obj\Debug\net8.0\lab1alg.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kolia\AppData\Roaming\r2modmanPlus-local\REPO\profiles\Default\BepInEx\config\lab1alg\lab1alg\obj\Debug\net8.0\lab1alg.AssemblyInfoInputs.cache
+C:\Users\kolia\AppData\Roaming\r2modmanPlus-local\REPO\profiles\Default\BepInEx\config\lab1alg\lab1alg\obj\Debug\net8.0\lab1alg.AssemblyInfo.cs
+C:\Users\kolia\AppData\Roaming\r2modmanPlus-local\REPO\profiles\Default\BepInEx\config\lab1alg\lab1alg\obj\Debug\net8.0\lab1alg.csproj.CoreCompileInputs.cache
+C:\Users\kolia\AppData\Roaming\r2modmanPlus-local\REPO\profiles\Default\BepInEx\config\lab1alg\lab1alg\obj\Debug\net8.0\lab1alg.dll
+C:\Users\kolia\AppData\Roaming\r2modmanPlus-local\REPO\profiles\Default\BepInEx\config\lab1alg\lab1alg\obj\Debug\net8.0\refint\lab1alg.dll
+C:\Users\kolia\AppData\Roaming\r2modmanPlus-local\REPO\profiles\Default\BepInEx\config\lab1alg\lab1alg\obj\Debug\net8.0\lab1alg.pdb
+C:\Users\kolia\AppData\Roaming\r2modmanPlus-local\REPO\profiles\Default\BepInEx\config\lab1alg\lab1alg\obj\Debug\net8.0\lab1alg.genruntimeconfig.cache
+C:\Users\kolia\AppData\Roaming\r2modmanPlus-local\REPO\profiles\Default\BepInEx\config\lab1alg\lab1alg\obj\Debug\net8.0\ref\lab1alg.dll
